@@ -1,0 +1,5 @@
+           Time    Speed        Read     Read   Mapped   Mapped   Mapped   Mapped Unmapped Unmapped Unmapped Unmapped
+                    M/hr      number   length   unique   length   MMrate    multi   multi+       MM    short    other
+Oct 05 01:06:33	Started 1st pass mapping
+Oct 05 01:06:34	Finished 1st pass mapping
+ALL DONE!

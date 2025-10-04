@@ -1,0 +1,47 @@
+STAR version=                 2.7.11b
+STAR compilation time,server,dir= :/opt/mambaforge/envs/bioconda/conda-bld/star_1753326329267/work/source
+##### Command Line:
+STAR --runThreadN 8 --genomeDir star_GRCh38 --readFilesIn ./human/eipl_A.1.fastq.gz ./human/eipl_A.2.fastq.gz --readFilesCommand "gunzip -c" --twopassMode Basic --outSAMtype BAM SortedByCoordinate --quantMode GeneCounts --outFileNamePrefix sample1_
+##### Initial USER parameters from Command Line:
+outFileNamePrefix                 sample1_
+###### All USER parameters from Command Line:
+runThreadN                    8     ~RE-DEFINED
+genomeDir                     star_GRCh38     ~RE-DEFINED
+readFilesIn                   ./human/eipl_A.1.fastq.gz   ./human/eipl_A.2.fastq.gz        ~RE-DEFINED
+readFilesCommand              "gunzip -c"        ~RE-DEFINED
+twopassMode                   Basic     ~RE-DEFINED
+outSAMtype                    BAM   SortedByCoordinate        ~RE-DEFINED
+quantMode                     GeneCounts        ~RE-DEFINED
+outFileNamePrefix             sample1_     ~RE-DEFINED
+##### Finished reading parameters from all sources
+
+##### Final user re-defined parameters-----------------:
+runThreadN                        8
+genomeDir                         star_GRCh38
+readFilesIn                       ./human/eipl_A.1.fastq.gz   ./human/eipl_A.2.fastq.gz   
+readFilesCommand                  "gunzip -c"   
+outFileNamePrefix                 sample1_
+outSAMtype                        BAM   SortedByCoordinate   
+quantMode                         GeneCounts   
+twopassMode                       Basic
+
+-------------------------------
+##### Final effective command line:
+STAR   --runThreadN 8   --genomeDir star_GRCh38   --readFilesIn ./human/eipl_A.1.fastq.gz   ./human/eipl_A.2.fastq.gz      --readFilesCommand "gunzip -c"      --outFileNamePrefix sample1_   --outSAMtype BAM   SortedByCoordinate      --quantMode GeneCounts      --twopassMode Basic
+----------------------------------------
+
+Number of fastq files for each mate = 1
+
+   Input read files for mate 1 :
+-rw-r--r--@ 1 svitlanamoiseyenko  staff  20520217 Oct  4 22:18 ./human/eipl_A.1.fastq.gz
+
+   readsCommandsFile:
+exec > "sample1__STARtmp/tmp.fifo.read1"
+echo FILE 0
+gunzip -c      "./human/eipl_A.1.fastq.gz"
+
+
+EXITING: because of fatal EXECUTION error: Failed spawning readFilesCommand
+2: No such file or directory
+
+Oct 04 23:56:29 ...... FATAL ERROR, exiting

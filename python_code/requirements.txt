@@ -1,0 +1,5 @@
+
+pandas
+numpy
+pyDESeq2
+matplotlib

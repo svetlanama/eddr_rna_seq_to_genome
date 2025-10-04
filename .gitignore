@@ -1,0 +1,7 @@
+GRCh38.primary_assembly.*
+GRCh38.primary_assembly.fa
+gencode.v49.annotation.gtf
+
+.DS_Store
+
+GRCh38_star_index/

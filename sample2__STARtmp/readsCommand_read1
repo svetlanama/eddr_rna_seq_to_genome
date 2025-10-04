@@ -1,0 +1,3 @@
+exec > "sample2__STARtmp/tmp.fifo.read1"
+echo FILE 0
+gzcat      "./human/eipl_A.1.fastq.gz"

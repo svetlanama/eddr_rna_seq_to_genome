@@ -1,0 +1,44 @@
+STAR version=                 2.7.11b
+STAR compilation time,server,dir= :/opt/mambaforge/envs/bioconda/conda-bld/star_1753326329267/work/source
+##### Command Line:
+STAR --runThreadN 8 --genomeDir GRCh38_star_index --readFilesIn human/eipl_A.1.fastq.gz human/eipl_A.2.fastq.gz --readFilesCommand gzcat --twopassMode Basic --outSAMtype BAM SortedByCoordinate --quantMode GeneCounts
+##### Initial USER parameters from Command Line:
+###### All USER parameters from Command Line:
+runThreadN                    8     ~RE-DEFINED
+genomeDir                     GRCh38_star_index     ~RE-DEFINED
+readFilesIn                   human/eipl_A.1.fastq.gz   human/eipl_A.2.fastq.gz        ~RE-DEFINED
+readFilesCommand              gzcat        ~RE-DEFINED
+twopassMode                   Basic     ~RE-DEFINED
+outSAMtype                    BAM   SortedByCoordinate        ~RE-DEFINED
+quantMode                     GeneCounts        ~RE-DEFINED
+##### Finished reading parameters from all sources
+
+##### Final user re-defined parameters-----------------:
+runThreadN                        8
+genomeDir                         GRCh38_star_index
+readFilesIn                       human/eipl_A.1.fastq.gz   human/eipl_A.2.fastq.gz   
+readFilesCommand                  gzcat   
+outSAMtype                        BAM   SortedByCoordinate   
+quantMode                         GeneCounts   
+twopassMode                       Basic
+
+-------------------------------
+##### Final effective command line:
+STAR   --runThreadN 8   --genomeDir GRCh38_star_index   --readFilesIn human/eipl_A.1.fastq.gz   human/eipl_A.2.fastq.gz      --readFilesCommand gzcat      --outSAMtype BAM   SortedByCoordinate      --quantMode GeneCounts      --twopassMode Basic
+----------------------------------------
+
+Number of fastq files for each mate = 1
+
+   Input read files for mate 1 :
+-rw-r--r--@ 1 svitlanamoiseyenko  staff  20520217 Oct  4 22:18 human/eipl_A.1.fastq.gz
+
+   readsCommandsFile:
+exec > "./_STARtmp/tmp.fifo.read1"
+echo FILE 0
+gzcat      "human/eipl_A.1.fastq.gz"
+
+
+EXITING: because of fatal EXECUTION error: Failed spawning readFilesCommand
+2: No such file or directory
+
+Oct 05 00:14:44 ...... FATAL ERROR, exiting

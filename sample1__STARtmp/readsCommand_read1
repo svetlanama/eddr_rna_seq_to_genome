@@ -1,0 +1,3 @@
+exec > "sample1__STARtmp/tmp.fifo.read1"
+echo FILE 0
+gunzip -c      "./human/eipl_A.1.fastq.gz"
